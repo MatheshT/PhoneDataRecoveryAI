@@ -8,7 +8,7 @@
 
 **AegisForensic AI Intelligence Studio** is a digital forensics acquisition, evidence carving, and AI restoration platform engineered for cybersecurity professionals, law enforcement, digital forensics analysts, and incident responders. 
 
-It connects to Android smartphones over ADB (USB / Wi-Fi) to extract live telemetry, carve deleted records from unallocated database space and kernel telecom buffers, decrypt WhatsApp chat databases and voice notes, and apply AI super-resolution to carved media fragments.
+It connects to Android smartphones over ADB (USB / Wi-Fi) to extract live telemetry, carve deleted records from unallocated database space and kernel telecom buffers, extract encrypted WhatsApp chat databases (`crypt14`/`crypt15`) and voice notes, and apply AI super-resolution to carved media fragments.
 
 ---
 
